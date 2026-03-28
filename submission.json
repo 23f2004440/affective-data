@@ -1,0 +1,8 @@
+{
+  "prompt": "A cinematic, wide-angle shot of a colossal, infinite circular library. The bottom shelves are packed with vibrant, textured hand-bound books. As the shelves rise, the books become increasingly translucent, eventually turning into literal plumes of gray smoke and falling sand, leaving behind glowing 'ghost' outlines of where knowledge once sat. The lighting is melancholic, with a single beam of light illuminating the vast, empty height of the room. No text, no charts. The composition emphasizes the sheer scale of what is being lost to silence. High detail, 8k, evocative textures of parchment and ash.",
+  "model": "Gemini 3 Flash (Nano Banana 2)",
+  "dataset_name": "UNESCO Atlas of the World's Languages in Danger",
+  "dataset_url": "https://en.unesco.org/languages-atlas/",
+  "insight": "The accelerating disappearance of global linguistic diversity creates an irreversible vacuum of human knowledge and cultural identity.",
+  "publish_email": true
+}
